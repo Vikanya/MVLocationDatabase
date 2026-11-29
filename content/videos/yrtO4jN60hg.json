@@ -1,0 +1,40 @@
+{
+  "title": "KIIRAS (키라스) ‘OVER U’ OFFICIAL MV",
+  "platform": "youtube",
+  "url": "https://www.youtube.com/watch?v=yrtO4jN60hg",
+  "published": "2026-11-26",
+  "artists": [
+    "kiiras"
+  ],
+  "songs": [
+    {
+      "title": "OVER U"
+    }
+  ],
+  "type": "mv",
+  "channel": "KIIRAS",
+  "embeddable": true,
+  "appearances": [
+    {
+      "location": "acres-space-gas-station",
+      "screenshots": [
+        {
+          "image": "/media/full/c635b0c1d42e.webp",
+          "set": "spot-1"
+        },
+        {
+          "image": "/media/full/d50bba1be71a.webp",
+          "set": "spot-2"
+        },
+        {
+          "image": "/media/full/9b878426da7c.webp",
+          "set": "spot-3"
+        },
+        {
+          "image": "/media/full/0bc266291e36.webp",
+          "set": "spot-4"
+        }
+      ]
+    }
+  ]
+}

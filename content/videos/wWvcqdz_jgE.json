@@ -1,0 +1,33 @@
+{
+  "title": "EXO-KASE 엑소-카이세훈 'Waking Up The City' MV",
+  "platform": "youtube",
+  "url": "https://www.youtube.com/watch?v=wWvcqdz_jgE",
+  "published": "2026-12-01",
+  "artists": [
+    "exo",
+    "kai"
+  ],
+  "songs": [
+    {
+      "title": "Waking Up The City"
+    }
+  ],
+  "type": "mv",
+  "channel": "SMTOWN",
+  "embeddable": true,
+  "appearances": [
+    {
+      "location": "abandoned-park-1",
+      "screenshots": [
+        {
+          "image": "/media/full/530d133b521c.webp",
+          "set": "spot-1"
+        },
+        {
+          "image": "/media/full/ece146d7508d.webp",
+          "set": "spot-2"
+        }
+      ]
+    }
+  ]
+}

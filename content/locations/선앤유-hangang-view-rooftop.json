@@ -1,0 +1,28 @@
+{
+  "name": "선앤유 Hangang View Rooftop",
+  "status": "identified",
+  "coordinates": {
+    "lat": 37.5364237450275,
+    "lng": 126.896593026719
+  },
+  "coordinates_source": "google maps link",
+  "links": {
+    "google_maps": [
+      "https://maps.app.goo.gl/5o9o1VQmjybzvrwBA"
+    ],
+    "naver_map": [
+      "https://naver.me/GNJVDkBk"
+    ],
+    "website": [
+      "https://www.spacecloud.kr/space/77275"
+    ]
+  },
+  "photos": [
+    "/media/full/73e59e7f4932.webp",
+    "/media/full/cbdf5e447448.webp",
+    "/media/full/06978d43f0ad.webp"
+  ],
+  "tags": [
+    "Rooftop"
+  ]
+}

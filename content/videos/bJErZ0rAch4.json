@@ -1,0 +1,27 @@
+{
+  "title": "Billlie | 꿈처럼 | COVER BY SUHYEON",
+  "platform": "youtube",
+  "url": "https://www.youtube.com/watch?v=bJErZ0rAch4",
+  "published": "2026-11-17",
+  "artists": [
+    "billlie"
+  ],
+  "songs": [
+    {
+      "title_ko": "꿈처럼"
+    }
+  ],
+  "type": "cover",
+  "channel": "Billlie",
+  "embeddable": true,
+  "appearances": [
+    {
+      "location": "선앤유-hangang-view-rooftop",
+      "screenshots": [
+        {
+          "image": "/media/full/4fa588b3a898.webp"
+        }
+      ]
+    }
+  ]
+}

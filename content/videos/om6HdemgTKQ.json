@@ -1,0 +1,27 @@
+{
+  "title": "BTS (방탄소년단) 'SWIM' Live Clip II. (Swimming Pool ver.)",
+  "platform": "youtube",
+  "url": "https://www.youtube.com/watch?v=om6HdemgTKQ",
+  "published": "2026-03-31",
+  "artists": [
+    "bts"
+  ],
+  "songs": [
+    {
+      "title": "SWIM"
+    }
+  ],
+  "type": "live",
+  "channel": "BANGTANTV",
+  "embeddable": true,
+  "appearances": [
+    {
+      "location": "swimming-pools-3",
+      "screenshots": [
+        {
+          "image": "/media/full/2ebc1115222b.webp"
+        }
+      ]
+    }
+  ]
+}
